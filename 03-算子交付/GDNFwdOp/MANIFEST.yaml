@@ -8,7 +8,7 @@ kernel_commit: "TileOPs-ascend950-v010 工作树（delivery branch feat/op-GDNFw
 correctness:
   pass: true
   cases: 11
-  detail: "tests/ops/test_gdn.py（48 passed）"
+  detail: "tests/ops/test_gdn.py → 11 passed, 49 skipped"
 
 precision:
   pass: true
